@@ -1,0 +1,24 @@
+[
+  {
+    "program_id": "1-78676561",
+    "webpage": "https://areena.yle.fi/1-78676561",
+    "title": "Kansanradio: Forssan seudullakin on ihmisiä!: 2026-11-20T18:00",
+    "episode_title": "Kansanradio: Forssan seudullakin on ihmisiä!",
+    "description": "Paikallisuutiset eivät ole tarpeeksi paikallisia. Muun muassa sellainen harmittaa tämän viikon Kansanradiossa. Kuten harmittaa myös epäonnistunut vaaratiedotekokeilu ja tulevat linnanjuhlat. Jotain positiivista sentään, kun Kankkulan kaivo on löydetty!\n\nToimittajana Lasse Olkinuora\n\nOsallistu keskusteluun ja soita 0800 154 64 tai WhatsApp 044 55 154 64.Kansanradion ihmisvastaaja numerossa 0800 154 64 sunnuntaisin klo 12.30 - 15.30. Kuuntelijoiden juttupaikka - tosikoille ja veitikoille. yle.fi/kansanradio",
+    "filename": "Kansanradio: Forssan seudullakin on ihmisiä!: 2026-11-20T18:00.mp3",
+    "flavors": [
+      {
+        "media_type": "audio",
+        "backends": [
+          "wget"
+        ],
+        "url": "https://yleawsaudioipv4.akamaized.net/aod/world/78-73426877ba54413eb1cc3d5fce8424fe/audio-1795108092915.mp3?hdnts=exp=1795242002~acl=/aod/world/78-73426877ba54413eb1cc3d5fce8424fe/*~hmac=240b211fb4bc1a77266a522c370351435062a80c41180a02e426fad7f83db07e"
+      }
+    ],
+    "duration_seconds": 1877,
+    "subtitles": [],
+    "thumbnail": "https://images.cdn.yle.fi/image/upload/f_auto,c_limit,w_1080,q_auto/v1792573290/13-1-2143312-1611653020795",
+    "region": "World",
+    "publish_timestamp": "2026-11-20T18:00:00+02:00"
+  }
+]
