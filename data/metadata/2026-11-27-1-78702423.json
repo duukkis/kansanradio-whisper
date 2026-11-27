@@ -1,0 +1,24 @@
+[
+  {
+    "program_id": "1-78702423",
+    "webpage": "https://areena.yle.fi/1-78702423",
+    "title": "Kansanradio: Ketuttaa kuin pientä oravaa!: 2026-11-27T18:00",
+    "episode_title": "Kansanradio: Ketuttaa kuin pientä oravaa!",
+    "description": "Tällä viikolla Kansanradiossa harmittaa useampikin asia. Kiinalaiset pulloharjat, ihmiset jotka tukevat Venäjää ja sarjakakkaajan saama huomio.\nMutta Turussa kaikki on hyvin ja shoutout kaikille mummoille.\n\nToimittajana Lasse Olkinuora\n\nOsallistu keskusteluun ja soita 0800 154 64 tai WhatsApp 044 55 154 64.Kansanradion ihmisvastaaja numerossa 0800 154 64 sunnuntaisin klo 12.30 - 15.30. Kuuntelijoiden juttupaikka - tosikoille ja veitikoille. yle.fi/kansanradio",
+    "filename": "Kansanradio: Ketuttaa kuin pientä oravaa!: 2026-11-27T18:00.mp3",
+    "flavors": [
+      {
+        "media_type": "audio",
+        "backends": [
+          "wget"
+        ],
+        "url": "https://yleawsaudioipv4.akamaized.net/aod/world/78-c13a4a5016c54cd2899f7235a6b801a0/audio-1795703713525.mp3?hdnts=exp=1795840805~acl=/aod/world/78-c13a4a5016c54cd2899f7235a6b801a0/*~hmac=bfde25d22a4ab589d9971681a463ca54962ce5d17616b05e101d6a3d7ca39701"
+      }
+    ],
+    "duration_seconds": 1913,
+    "subtitles": [],
+    "thumbnail": "https://images.cdn.yle.fi/image/upload/f_auto,c_limit,w_1080,q_auto/v1795510297/13-1-2143312-1611653020795",
+    "region": "World",
+    "publish_timestamp": "2026-11-27T18:00:00+02:00"
+  }
+]
