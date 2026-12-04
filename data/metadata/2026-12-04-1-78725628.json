@@ -1,0 +1,24 @@
+[
+  {
+    "program_id": "1-78725628",
+    "webpage": "https://areena.yle.fi/1-78725628",
+    "title": "Kansanradio: Botoxipyllistelijät navettahommiin: 2026-12-04T18:00",
+    "episode_title": "Kansanradio: Botoxipyllistelijät navettahommiin",
+    "description": "Tositelevisiokilpailut herättävät ajatuksia Kansanradiossa. Erään soittajan mukaan Helsingissä asuu vain herroja. Mukana jaksossa seikkailevat myös Kekkonen ja Mannerheim. Ja ehdotetaanpa vielä rollaattoreihin konekivääreitä.\n\nToimittajana Lauri Koivisto.\n\nOsallistu keskusteluun ja soita 0800 154 64 tai WhatsApp 044 55 154 64.\nKansanradion ihmisvastaaja numerossa 0800 154 64 sunnuntaisin klo 12.30 - 15.30.\n\nKuuntelijoiden juttupaikka - tosikoille ja veitikoille. yle.fi/kansanradio",
+    "filename": "Kansanradio: Botoxipyllistelijät navettahommiin: 2026-12-04T18:00.mp3",
+    "flavors": [
+      {
+        "media_type": "audio",
+        "backends": [
+          "wget"
+        ],
+        "url": "https://yleawsaudioipv4.akamaized.net/aod/world/78-bd04b30f3cac429ab3872e33a32e09a7/audio-1796221490745.mp3?hdnts=exp=1796445603~acl=/aod/world/78-bd04b30f3cac429ab3872e33a32e09a7/*~hmac=a4e95f98d1a6888958153ab5b424bab00ea602c90c783be570bfa6ecee8f125f"
+      }
+    ],
+    "duration_seconds": 1995,
+    "subtitles": [],
+    "thumbnail": "https://images.cdn.yle.fi/image/upload/f_auto,c_limit,w_1080,q_auto/v1795510297/13-1-2143312-1611653020795",
+    "region": "World",
+    "publish_timestamp": "2026-12-04T18:00:00+02:00"
+  }
+]
