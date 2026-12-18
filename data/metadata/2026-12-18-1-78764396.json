@@ -1,0 +1,24 @@
+[
+  {
+    "program_id": "1-78764396",
+    "webpage": "https://areena.yle.fi/1-78764396",
+    "title": "Kansanradio: Pitääkö vielä taivaan portillakin kirjautua?: 2026-12-18T18:00",
+    "episode_title": "Kansanradio: Pitääkö vielä taivaan portillakin kirjautua?",
+    "description": "Tämän kerran jaksossa ollaan osittain joulu- ja uskontoteemoissa, toki paljon muutakin on luvassa. Yksi kansalainen ehdottaa Nylon Beat- teemaista Kansanradiota. Ja Mauno Voutilainen tarjoutuu ruokapalkalla pelleksi pikkujouluihin.\n\nToimittajana Lauri Koivisto.\n\nHyvää joulua!\n\nOsallistu keskusteluun ja soita 0800 154 64 tai WhatsApp 044 55 154 64.\nKansanradion ihmisvastaaja numerossa 0800 154 64 sunnuntaisin klo 12.30 - 15.30.\n\nKuuntelijoiden juttupaikka - tosikoille ja veitikoille. yle.fi/kansanradio",
+    "filename": "Kansanradio: Pitääkö vielä taivaan portillakin kirjautua?: 2026-12-18T18:00.mp3",
+    "flavors": [
+      {
+        "media_type": "audio",
+        "backends": [
+          "wget"
+        ],
+        "url": "https://yleawsaudioipv4.akamaized.net/aod/world/78-371eac204e254da6b920a1cbae31190a/audio-1797437581637.mp3?hdnts=exp=1797658844~acl=/aod/world/78-371eac204e254da6b920a1cbae31190a/*~hmac=58232b8ba429e42cf3f6cd838a444eff2de12e766aeff2908d7ef697bc772e05"
+      }
+    ],
+    "duration_seconds": 1999,
+    "subtitles": [],
+    "thumbnail": "https://images.cdn.yle.fi/image/upload/f_auto,c_limit,w_1080,q_auto/v1795510297/13-1-2143312-1611653020795",
+    "region": "World",
+    "publish_timestamp": "2026-12-18T18:00:00+02:00"
+  }
+]
