@@ -1,0 +1,24 @@
+[
+  {
+    "program_id": "1-78818994",
+    "webpage": "https://areena.yle.fi/1-78818994",
+    "title": "Kansanradio: Ei ole enää turvassa Pihtiputaan mummokaan: 2027-01-01T18:00",
+    "episode_title": "Kansanradio: Ei ole enää turvassa Pihtiputaan mummokaan",
+    "description": "Loppuvuoden ohjus-uutinen puhuttaa Kansanradiossa monesta kulmasta. Joulukin on vielä kansalaisten mielessä. Nuoremman polven soittaja ihmettelee: miksi Kuumanlinjan joulupukki ei vastaa? Ja vanhoja Eduskunnan kyselytunteja kaivataan uusintana televisioon inhon tasapainon säilyttämiseksi.\n\nToimittajana Lauri Koivisto.\n\nOsallistu keskusteluun ja soita 0800 154 64 tai WhatsApp 044 55 154 64.\nKansanradion ihmisvastaaja numerossa 0800 154 64 sunnuntaisin klo 12.30 - 15.30.\n\nKuuntelijoiden juttupaikka - tosikoille ja veitikoille. yle.fi/kansanradio",
+    "filename": "Kansanradio: Ei ole enää turvassa Pihtiputaan mummokaan: 2027-01-01T18:00.mp3",
+    "flavors": [
+      {
+        "media_type": "audio",
+        "backends": [
+          "wget"
+        ],
+        "url": "https://yleawsaudioipv4.akamaized.net/aod/world/78-2ac1678ee8124138a1f15eaf26b4364c/audio-1798632291277.mp3?hdnts=exp=1798866004~acl=/aod/world/78-2ac1678ee8124138a1f15eaf26b4364c/*~hmac=59abd3f199f007a53eb6645398973219ac11fc29a0c1ca8c90efdeda0daf247f"
+      }
+    ],
+    "duration_seconds": 1997,
+    "subtitles": [],
+    "thumbnail": "https://images.cdn.yle.fi/image/upload/f_auto,c_limit,w_1080,q_auto/v1795510297/13-1-2143312-1611653020795",
+    "region": "World",
+    "publish_timestamp": "2027-01-01T18:00:00+02:00"
+  }
+]
